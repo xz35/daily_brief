@@ -3679,5 +3679,15 @@
     "coupon": null,
     "ratings": null,
     "cik": "1826457"
+  },
+  {
+    "date": "2026-12-01",
+    "issuer": "Becton Dickinson & Co",
+    "size": null,
+    "tenor": null,
+    "spread": null,
+    "coupon": "3.901%",
+    "ratings": null,
+    "cik": "10795"
   }
 ]
