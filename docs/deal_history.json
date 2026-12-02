@@ -3689,5 +3689,55 @@
     "coupon": "3.901%",
     "ratings": null,
     "cik": "10795"
+  },
+  {
+    "date": "2026-12-02",
+    "issuer": "Mastec Inc",
+    "size": "$600.0 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": "5.875%",
+    "ratings": null,
+    "cik": "15615"
+  },
+  {
+    "date": "2026-12-02",
+    "issuer": "Southwest Gas Corp",
+    "size": "$350 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": "5.650%",
+    "ratings": null,
+    "cik": "92416"
+  },
+  {
+    "date": "2026-12-02",
+    "issuer": "Florida Power & Light Co",
+    "size": null,
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "37634"
+  },
+  {
+    "date": "2026-12-02",
+    "issuer": "C. H. Robinson Worldwide, Inc.",
+    "size": "$800 million",
+    "tenor": null,
+    "spread": "T+15 bps",
+    "coupon": "5.850%",
+    "ratings": null,
+    "cik": "1043277"
+  },
+  {
+    "date": "2026-12-02",
+    "issuer": "Deutsche Bank Aktiengesellschaft",
+    "size": "$1.5 billion",
+    "tenor": null,
+    "spread": null,
+    "coupon": "5.815%",
+    "ratings": null,
+    "cik": "1159508"
   }
 ]
