@@ -3739,5 +3739,45 @@
     "coupon": "5.815%",
     "ratings": null,
     "cik": "1159508"
+  },
+  {
+    "date": "2026-12-03",
+    "issuer": "C. H. Robinson Worldwide, Inc.",
+    "size": "$923 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": "5.850%",
+    "ratings": null,
+    "cik": "1043277"
+  },
+  {
+    "date": "2026-12-03",
+    "issuer": "Sierra Pacific Power Co",
+    "size": "$400.0 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": "6.050%",
+    "ratings": null,
+    "cik": "90144"
+  },
+  {
+    "date": "2026-12-03",
+    "issuer": "Us Bancorp \\De\\",
+    "size": "$300 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "36104"
+  },
+  {
+    "date": "2026-12-03",
+    "issuer": "Swedish Export Credit Corp",
+    "size": null,
+    "tenor": null,
+    "spread": null,
+    "coupon": "0%",
+    "ratings": null,
+    "cik": "352960"
   }
 ]
