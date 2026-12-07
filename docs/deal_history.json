@@ -3779,5 +3779,35 @@
     "coupon": "0%",
     "ratings": null,
     "cik": "352960"
+  },
+  {
+    "date": "2026-12-07",
+    "issuer": "Crescent Biopharma, Inc.",
+    "size": "$250.0 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "1253689"
+  },
+  {
+    "date": "2026-12-07",
+    "issuer": "Hallador Energy Co",
+    "size": "$350.0 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "788965"
+  },
+  {
+    "date": "2026-12-07",
+    "issuer": "Nnn Reit, Inc.",
+    "size": "$350 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": "5.800%",
+    "ratings": null,
+    "cik": "751364"
   }
 ]
