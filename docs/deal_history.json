@@ -3809,5 +3809,38 @@
     "coupon": "5.800%",
     "ratings": null,
     "cik": "751364"
+  },
+  {
+    "date": "2026-12-09",
+    "issuer": "Parabolic Technologies, Inc.",
+    "size": "$250.0 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "1826011"
+  },
+  {
+    "date": "2026-12-09",
+    "issuer": "Alx Oncology Holdings Inc",
+    "size": "$700 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "1810182"
+  },
+  {
+    "date": "2026-12-09",
+    "issuer": "Equinix Europe 2 Financing Corp Llc",
+    "size": "$750 million",
+    "tenor": null,
+    "spread": "T+140 bps",
+    "coupon": "6.300%",
+    "ratings": {
+      "sp": "BBB+",
+      "fitch": "BBB+"
+    },
+    "cik": "2015000"
   }
 ]
