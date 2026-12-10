@@ -3842,5 +3842,15 @@
       "fitch": "BBB+"
     },
     "cik": "2015000"
+  },
+  {
+    "date": "2026-12-10",
+    "issuer": "Virginia Electric & Power Co",
+    "size": "$340 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "103682"
   }
 ]
