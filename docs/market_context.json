@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "summary": "Stepping back to synthesize the broader picture, today\u2019s price action directly extends the regime standoff we have tracked throughout the past week, but with a decisive shift in how corporate supply and credit risk interact. We are witnessing a clear decoupling between macro reality and asset pricing."
-  },
-  {
-    "date": "2026-11-27",
-    "summary": "Stepping back to synthesize the broader picture, today\u2019s price action continues the regime standoff we have tracked throughout the past week, but the crack in the foundation is now visible."
-  },
-  {
     "date": "2026-11-30",
     "summary": "Stepping back to synthesize the cross-asset signals, today\u2019s price action confirms the regime shift we anticipated late last week: the friction between duration and credit risk has reached a tipping point. For weeks, high nominal Treasury yields masked underlying credit risk, keeping spreads artificially tight."
   },
@@ -46,5 +38,9 @@
   {
     "date": "2026-12-11",
     "summary": "Stepping back to synthesize the landscape, today's price action marks the unwinding of the regime standoff we have tracked throughout the week. The extreme friction between front-end rate pricing and credit spread tightness is finally breaking\u2014not through a dovish pivot, but through a simultaneous valuation shock in tech equities and widening junk spreads."
+  },
+  {
+    "date": "2026-12-14",
+    "summary": "Stepping back to synthesize the landscape, today\u2019s price action confirms that the regime standoff we have tracked over the past several sessions has resolved into a structural widening. The friction between front-end rate pricing and credit spreads could only hold as long as corporate cash flows and mega-cap tech momentum appeared impervious to high funding costs. That dam has broken."
   }
 ]

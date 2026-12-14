@@ -3852,5 +3852,35 @@
     "coupon": null,
     "ratings": null,
     "cik": "103682"
+  },
+  {
+    "date": "2026-12-14",
+    "issuer": "Decoy Therapeutics Inc.",
+    "size": "$250 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "1615219"
+  },
+  {
+    "date": "2026-12-14",
+    "issuer": "Pmv Pharmaceuticals, Inc.",
+    "size": "$250.0 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "1699382"
+  },
+  {
+    "date": "2026-12-14",
+    "issuer": "Prokidney Corp.",
+    "size": "$1.235 billion",
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "1850270"
   }
 ]
