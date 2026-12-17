@@ -3892,5 +3892,15 @@
     "coupon": null,
     "ratings": null,
     "cik": "1970622"
+  },
+  {
+    "date": "2026-12-17",
+    "issuer": "Prospect Capital Corp",
+    "size": "$263.2 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": "8.95%",
+    "ratings": null,
+    "cik": "1287032"
   }
 ]
