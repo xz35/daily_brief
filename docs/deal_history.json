@@ -3922,5 +3922,25 @@
     "coupon": null,
     "ratings": null,
     "cik": "1468748"
+  },
+  {
+    "date": "2026-12-21",
+    "issuer": "Prelude Therapeutics Inc",
+    "size": "$250 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "1678660"
+  },
+  {
+    "date": "2026-12-21",
+    "issuer": "Deep Fission, Inc.",
+    "size": "$1.235 billion",
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "1918102"
   }
 ]
