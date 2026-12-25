@@ -15,6 +15,15 @@
     </image>
     <itunes:image href="https://xz35.github.io/daily_brief/logo.png" />
     <item>
+      <title>Morning Brief — 2026-12-25</title>
+      <description>Daily market briefing for 2026-12-25. Macro, rates, credit, and IG new issues.</description>
+      <pubDate>Fri, 25 Dec 2026 12:15:33 +0000</pubDate>
+      <guid isPermaLink="false">https://xz35.github.io/daily_brief/episodes/2026-12-25.mp3</guid>
+      <enclosure url="https://xz35.github.io/daily_brief/episodes/2026-12-25.mp3" length="5909420" type="audio/mpeg" />
+      <itunes:duration>00:06:09</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Morning Brief — 2026-12-24</title>
       <description>Daily market briefing for 2026-12-24. Macro, rates, credit, and IG new issues.</description>
       <pubDate>Thu, 24 Dec 2026 12:11:36 +0000</pubDate>
@@ -57,15 +66,6 @@
       <guid isPermaLink="false">https://xz35.github.io/daily_brief/episodes/2026-12-18.mp3</guid>
       <enclosure url="https://xz35.github.io/daily_brief/episodes/2026-12-18.mp3" length="9369260" type="audio/mpeg" />
       <itunes:duration>00:09:45</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Morning Brief — 2026-12-17</title>
-      <description>Daily market briefing for 2026-12-17. Macro, rates, credit, and IG new issues.</description>
-      <pubDate>Thu, 17 Dec 2026 12:04:38 +0000</pubDate>
-      <guid isPermaLink="false">https://xz35.github.io/daily_brief/episodes/2026-12-17.mp3</guid>
-      <enclosure url="https://xz35.github.io/daily_brief/episodes/2026-12-17.mp3" length="8129708" type="audio/mpeg" />
-      <itunes:duration>00:08:28</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
