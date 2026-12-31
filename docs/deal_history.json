@@ -3962,5 +3962,15 @@
     "coupon": null,
     "ratings": null,
     "cik": "1775194"
+  },
+  {
+    "date": "2026-12-31",
+    "issuer": "Inovio Pharmaceuticals, Inc.",
+    "size": "$250.0 million",
+    "tenor": null,
+    "spread": null,
+    "coupon": null,
+    "ratings": null,
+    "cik": "1055726"
   }
 ]
