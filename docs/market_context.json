@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "summary": "Stepping back to synthesize the cross-asset landscape, today\u2019s price action continues the resolution of the regime standoff we have tracked throughout December. The tension between high policy rates and tight credit spreads could only hold so long as equity momentum and corporate balance sheets appeared completely indifferent to funding costs. That buffer is now gone."
-  },
-  {
     "date": "2026-12-17",
     "summary": "Stepping back to synthesize the landscape, today\u2019s price action confirms that the standoff between rates and credit spreads has broken decisively. For months, tight spreads relied on the assumption that corporate cash flows and mega-cap tech momentum were immune to funding costs. That buffer is gone."
   },
@@ -46,5 +42,9 @@
   {
     "date": "2026-12-31",
     "summary": "Stepping back to synthesize the landscape, today\u2019s tape hardens the regime contradiction we have tracked throughout late December. We are crossing into 2027 with rates pricing an unapologetically restrictive Fed, while high yield spreads at 351 basis points demand absolute macroeconomic perfection. The math simply cannot accommodate both."
+  },
+  {
+    "date": "2027-01-01",
+    "summary": "Stepping back to synthesize the landscape, today\u2019s setup crystallizes the regime contradiction we have tracked across late December into an unsustainable standoff. Equities have capitulated to the reality of higher discount rates and an aggressive commodity tax on growth. Rates have completely repriced the term structure of inflation risk."
   }
 ]
